@@ -4,6 +4,6 @@ This is the official documentation for the UndeadPandemic (Pro) Minecraft:Java S
 
 The file for the Pro version plugin will be available from the Spigot website soon.
 
-### Commands
-### Permissions
-### config.yml
+### [Commands](https://github.com/GamerMedic/UndeadPandemic/wiki/Commands)
+### [Permissions](https://github.com/GamerMedic/UndeadPandemic/wiki/Permissions)
+### [config.yml](https://github.com/GamerMedic/UndeadPandemic/wiki/config.yml)
