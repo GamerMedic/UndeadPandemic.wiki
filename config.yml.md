@@ -1,1 +1,3 @@
 # config.yml
+
+The default config.yml file is heavily documented within the file using comments/notes (identified by a # at the start of the line). Therefore the config.yml file is self-explantory, however, if there are parts that you don't understand, then please feel free to contact us on [Discord](https://discord.gg/aavU4ANV7x) or [raise an issue](https://github.com/GamerMedic/UndeadPandemic/issues/new?assignees=GamerMedic&labels=help+wanted%2C+question&template=issue.md&title=%5BISSUE%5D).
