@@ -12,6 +12,6 @@ This table shows which materials are used for our custom items.
 |       Revolver        |       MUSIC_DISC_FAR      |   The classic pistol. |
 |       Ammunition      |       SNOWBALL            |       Ammunition...   |
 |       Antibiotics     |       ENCHANTING_TABLE    |   An infection cure.  |
-|       Bandage         |       ENCHANTED_BOOK      |   A temporary fix.    |
+|       Bandage         |       ENCHANTED_BOOK      | Heal infection wound. |
 |       Keycard         |   ENCHANTED_GOLDEN_APPLE  |       Opens doors.    |
 |       Adrenaline      |       EXPERIENCE_BOTTLE   |    A temporary cure.  |
