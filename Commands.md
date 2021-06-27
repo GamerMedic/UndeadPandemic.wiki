@@ -53,11 +53,13 @@ The SafeZone create command will create a safe zone for the player using the Wor
 
 The delete command is used to delete the player's safe zone. A WorldEdit selection is not required as the plugin will find the player's current safe zone and delete it.
 
+You must include the world 'zone' after `delete`.
+
 #### Case Uses
 
 ***Examples***
 
-`/safezone delete`
+`/safezone delete zone`
 
 ### SafeZone:CanIBuild
 
