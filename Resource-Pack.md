@@ -4,13 +4,13 @@ This table shows which materials are used for our custom items.
 
 |       Coded Item      |       Minecraft Item      |       Description     |
 | :-------------------: | :-----------------------: | :-------------------: |
-|       Adrenaline      |       EXPERIENCE_BOTTLE   |    A temporary cure.  |
+|       Adrenaline      |       MUSIC_DISC_MALL     |    A temporary cure.  |
 |       AK-47           |       MUSIC_DISC_13       |   The Classic Rifle   |
 |       Ammunition      |       SNOWBALL            |       Ammunition...   |
-|       Antibiotics     |       BAT_SPAWN_EGG       |   An infection cure.  |
-|       Bandage         |       ENCHANTED_BOOK      | Heal infection wound. |
+|       Antibiotics     |       MUSIC_DISC_MELLOHI  |   An infection cure.  |
+|       Bandage         |       MUSIC_DISC_STAL     | Heal infection wound. |
 |       Barcine         |       MUSIC_DISC_BLOCKS   |   A military rifle.   |
-|       Keycard         |   ENCHANTED_GOLDEN_APPLE  |       Opens doors.    |
+|       Keycard         |       MUSIC_DISC_STRAD    |       Opens doors.    |
 |       MK31            |       MUSIC_DISC_CAT      |   A sniper rifle.     |
 |       Nuck            |       MUSIC_DISC_CHIRP    |   A farmers' shotgun. |
 |       Revolver        |       MUSIC_DISC_FAR      |   The classic pistol. |
