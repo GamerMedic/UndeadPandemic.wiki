@@ -63,7 +63,7 @@ You must include the world 'zone' after `delete`.
 
 ### SafeZone:Redefine
 
-The redefine command is used to update the players safe zone. This will be useful when players want to resize their safe zone.
+The redefine command is used to update the player's safe zone. This will be useful when players want to resize their safe zone.
 
 The player must have selected their entire new area, using the WorldEdit wand tool, to use this command.
 
