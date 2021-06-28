@@ -7,7 +7,7 @@ This table shows which materials are used for our custom items.
 |       Adrenaline      |       EXPERIENCE_BOTTLE   |    A temporary cure.  |
 |       AK-47           |       MUSIC_DISC_13       |   The Classic Rifle   |
 |       Ammunition      |       SNOWBALL            |       Ammunition...   |
-|       Antibiotics     |       ENCHANTING_TABLE    |   An infection cure.  |
+|       Antibiotics     |       BAT_SPAWN_EGG       |   An infection cure.  |
 |       Bandage         |       ENCHANTED_BOOK      | Heal infection wound. |
 |       Barcine         |       MUSIC_DISC_BLOCKS   |   A military rifle.   |
 |       Keycard         |   ENCHANTED_GOLDEN_APPLE  |       Opens doors.    |
