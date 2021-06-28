@@ -61,6 +61,18 @@ You must include the world 'zone' after `delete`.
 
 `/safezone delete zone`
 
+### SafeZone:Redefine
+
+The redefine command is used to update the players safe zone. This will be useful when players want to resize their safe zone.
+
+The player must have selected their entire new area, using the WorldEdit wand tool, to use this command.
+
+#### Case Uses
+
+***Examples***
+
+`/safezone redefine`
+
 ### SafeZone:CanIBuild
 
 The CanIBuild command is used as a textual check to see if the player will be able to create their safe zone. This command will return two lines: the first line will contain the number of blocks that the player has left to build with; and the second line will contain the number of blocks in their current selection. The player will not be able to create their safe zone if the number of blocks in their selection is more than the number of blocks that they have left.
