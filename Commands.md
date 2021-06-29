@@ -1,10 +1,10 @@
 # Commands
 
-### Reload
+### UndeadPandemic:Reload
 
 `/undeadpandemic reload` and `/undeadpandemicreload` will reload the UndeadPandemic `config.yml` file.
 
-### Give
+### UndeadPandemic:Give
 
 The `/undeadpandemic give` command is used to give weapons and ammo to players.
 
@@ -34,6 +34,22 @@ After specifying the weapon/ammo type, you must provide the amount.
 `/undeadpandemic give weapon 99P 1`
 
 `/undeadpandemic give ammo Pistol 10`
+
+### UndeadPandemic:KeyCard
+
+The KeyCard command will craft a keycard to open a door at a specified location.
+
+#### KeyCard:Cut
+
+Cut is the subcommand to craft a key card. You must then specify the XYZ co-ordinates of the door that the key card will open.
+
+If the X, Y, or Z co-ordinates are missing, the command will not work.
+
+#### Use Cases
+
+***Examples***
+
+`/undeadpandemic keycard cut 100 64 200`
 
 ### SafeZone
 
