@@ -50,7 +50,7 @@ You can also opt to add a description to the key card, which will be added to th
 Add a space between words by using an underscore ( _ ).
 You can create a new line using a pipe ( | ).
 
-Text formatting is currently not supported.
+Usual Minecraft Text Formatting is SUPPORTED.
 
 #### Use Cases
 
