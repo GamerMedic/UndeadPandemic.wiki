@@ -45,11 +45,20 @@ Cut is the subcommand to craft a key card. You must then specify the XYZ co-ordi
 
 If the X, Y, or Z co-ordinates are missing, the command will not work.
 
+You can also opt to add a description to the key card, which will be added to the lore of the key card. The description can be added on the end of the command and is limited to 128 characters per line, and is limited to 3 lines.
+
+Add a space between words by using an underscore ( _ ).
+You can create a new line using a pipe ( | ).
+
+Text formatting is currently not supported.
+
 #### Use Cases
 
 ***Examples***
 
 `/undeadpandemic keycard cut 100 64 200`
+
+`/undeadpandemic keycard cut 100 64 200 Key_Card_Description_Line`
 
 ### SafeZone
 
