@@ -30,6 +30,12 @@ The `undeadpandemic.safezone` permission allows the player to use all of the `/s
 
 Default User: Everyone
 
+### undeadpandemic.keycard.craft
+
+The `undeadpandemic.keycard.craft` permission allows the player to create a keycard.
+
+Default User: OP
+
 ### undeadpandemic.keycard.use
 
 The `undeadpandemic.keycard.use` permission allows the player to use a keycard on a door.
