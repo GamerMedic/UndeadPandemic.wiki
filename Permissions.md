@@ -29,3 +29,9 @@ Default User: OP
 The `undeadpandemic.safezone` permission allows the player to use all of the `/safezone` commands.
 
 Default User: Everyone
+
+### undeadpandemic.keycard.use
+
+The `undeadpandemic.keycard.use` permission allows the player to use a keycard on a door.
+
+Default User: Everyone
