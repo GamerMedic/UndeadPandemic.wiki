@@ -107,13 +107,3 @@ The CanIBuild command is used as a textual check to see if the player will be ab
 ***Examples***
 
 `/safezone canibuild`
-
-### SafeZone:Update
-
-The Update command will allow the player to change their safe zone using a new selection. This command works by deleting the players current safezone and creating a new safe zone based on their current selection. The Update command will not work if the player doesn't have enough blocks for the new safe zone, or if they have not selected anything.
-
-#### Case Uses
-
-***Examples***
-
-`/safezone update`
