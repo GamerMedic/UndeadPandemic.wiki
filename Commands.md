@@ -101,3 +101,28 @@ The info command is used as a textual check that shows the player how many plots
 ***Examples***
 
 `/safezone info`
+
+### SafeZone:Destroy
+
+The destroy command is used to delete the player's safe zone.
+
+The player simply needs to stand in the chunk where their safe zone was created and use this command.
+
+#### Case Uses
+
+***Examples***
+
+`/safezone destroy`
+
+### SafeZone:Plots
+
+The plots command is used to give plots to players, and to take plots from players.
+
+Just specify which action you want to perform (give|take), the player that you want the action to affect, and the number of plots that you'd like to give or take.
+
+#### Case Uses
+
+***Examples***
+
+`/safezone plots give SteveZR963 5`
+`/safezone plots take SteveZR963 5`
