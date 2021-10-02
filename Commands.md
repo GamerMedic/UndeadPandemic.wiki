@@ -35,6 +35,10 @@ After specifying the weapon/ammo type, you must provide the amount.
 
 `/undeadpandemic give ammo Pistol 10`
 
+#### Custom Weapons
+
+With the way that the plugin works, it's possible that you may be able to create custom weapons. However, this feature has not been tested and so if you attempt this and it creates an error, then you will not receive support because it is not a recognised feature. However, if you add a suggestion on the [UndeadPandemic Discord](https://www.discord.gg/aavU4ANV7x) then it may be tested and become a recognised feature.
+
 ### UndeadPandemic:KeyCard
 
 The KeyCard command will craft a keycard to open a door at a specified location.
@@ -50,60 +54,50 @@ You can also opt to add a description to the key card, which will be added to th
 Add a space between words by using an underscore ( _ ).
 You can create a new line using a pipe ( | ).
 
+You must specify the permanence criteria (true|false) and quantity required.
+
+Specifying 'false' on the permanence variable will mean that the key card will be 'used', in other words, removed from the player's inventory on use.
+
 Usual Minecraft Text Formatting is SUPPORTED.
 
 #### Use Cases
 
 ***Examples***
 
-`/undeadpandemic keycard cut 100 64 200`
-
-`/undeadpandemic keycard cut 100 64 200 Key_Card_Description_Line`
+`/undeadpandemic keycard cut 100 64 200 Key_Card_Description_Line false 1`
 
 ### SafeZone
 
-The SafeZone command is used to manage player safe zones. Players can create a SafeZone by using the WorldEdit wand, making a selection, and then using the SafeZone create command, as below.
+The SafeZone command is used to manage player safe zones. Players can create a SafeZone by standing in the area where they would like to create their safe zone.
 
-### SafeZone:Create
+### SafeZone:Build
 
-The SafeZone create command will create a safe zone for the player using the WorldEdit selection that the player has selected. Only a cuboid region can be created.
-
-#### Case Uses
-
-***Examples***
-
-`/safezone create`
-
-### SafeZone:Delete
-
-The delete command is used to delete the player's safe zone. A WorldEdit selection is not required as the plugin will find the player's current safe zone and delete it.
-
-You must include the world 'zone' after `delete`.
+The SafeZone build command will create a safe zone for the player by creating a WorldGuard region on the chunk where the player is standing when this command is used.
 
 #### Case Uses
 
 ***Examples***
 
-`/safezone delete zone`
+`/safezone build`
 
-### SafeZone:Redefine
+### SafeZone:Destroy
 
-The redefine command is used to update the player's safe zone. This will be useful when players want to resize their safe zone.
+The destroy command is used to delete the player's safe zone.
 
-The player must have selected their entire new area, using the WorldEdit wand tool, to use this command.
-
-#### Case Uses
-
-***Examples***
-
-`/safezone redefine`
-
-### SafeZone:CanIBuild
-
-The CanIBuild command is used as a textual check to see if the player will be able to create their safe zone. This command will return two lines: the first line will contain the number of blocks that the player has left to build with; and the second line will contain the number of blocks in their current selection. The player will not be able to create their safe zone if the number of blocks in their selection is more than the number of blocks that they have left.
+The player simply needs to stand in the chunk where their safe zone was created and use this command.
 
 #### Case Uses
 
 ***Examples***
 
-`/safezone canibuild`
+`/safezone destroy`
+
+### SafeZone:Info
+
+The info command is used as a textual check that shows the player how many plots they have remaining to create their safe zone.
+
+#### Case Uses
+
+***Examples***
+
+`/safezone info`
