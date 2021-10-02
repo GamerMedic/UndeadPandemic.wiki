@@ -7,14 +7,11 @@
 
 ### Creation
 
-Safe zones are created by using WorldEdit tools, this means that players must have access to the following WorldEdit permissions:
+Safe zones can be created using the SafeZone `build` and `destroy` commands.
 
-- `worldedit.wand`
-- `worldedit.selection.pos`
+See the [Commands Page](https://github.com/GamerMedic/UndeadPandemic/wiki/Commands) for details on how to use the SafeZone command.
 
-Once a selection has been made, the UndeadPandemic SafeZone command must be used. See the [Commands Page](https://github.com/GamerMedic/UndeadPandemic/wiki/Commands) for details on how to use the SafeZone command.
-
-Players will need to have enough blocks in order to create their SafeZone. They can check if they have enough blocks left by using the SafeZone CanIBuild command.
+Players will need to have enough plots in order to create their SafeZone. They can check if they have enough blocks left by using the SafeZone `info` command.
 
 ### Protection
 
@@ -26,4 +23,4 @@ Other players will not be able to build or break blocks within safe zones.
 
 #### Doors
 
-Iron doors can be opened and closed with the use of keycards. Keycards can be 'programmed' to only open certain doors, which can offer safe zones some level of special protection.
+Iron doors can be opened and closed with the use of keycards. Keycards can be 'programmed' to only open certain doors, which can offer safe zones full protection while allowing friends to visit.
