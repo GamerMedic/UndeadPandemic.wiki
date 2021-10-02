@@ -25,15 +25,15 @@ The possible ammo types are:
   - Rifle
   - Shotgun
 
-After specifying the weapon/ammo type, you must provide the amount.
+You **must** specify the target player. Online players will appear in the auto-tab complete list when writing the command. After specifying the weapon/ammo type, you must provide the amount.
 
 #### Case Uses
 
 ***Examples***
 
-`/undeadpandemic give weapon 99P 1`
+`/undeadpandemic give SteveZR963 weapon 99P 1`
 
-`/undeadpandemic give ammo Pistol 10`
+`/undeadpandemic give SteveZR963 ammo Pistol 10`
 
 #### Custom Weapons
 
