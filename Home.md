@@ -3,6 +3,7 @@
 This is the official documentation for the UndeadPandemic Minecraft:Java Spigot plugin.
 
 ### [Install](https://github.com/GamerMedic/UndeadPandemic/wiki/Install)
+### [QuickStart](https://github.com/GamerMedic/UndeadPandemic/wiki/QuickStart)
 ### [Commands](https://github.com/GamerMedic/UndeadPandemic/wiki/Commands)
 ### [Permissions](https://github.com/GamerMedic/UndeadPandemic/wiki/Permissions)
 ### [config.yml](https://github.com/GamerMedic/UndeadPandemic/wiki/config.yml)
