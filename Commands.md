@@ -125,4 +125,5 @@ Just specify which action you want to perform (give|take), the player that you w
 ***Examples***
 
 `/safezone plots give SteveZR963 5`
+
 `/safezone plots take SteveZR963 5`
