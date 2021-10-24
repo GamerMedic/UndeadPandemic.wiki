@@ -22,8 +22,10 @@ The possible weapon types are:
 The possible ammo types are:
 
   - Pistol
+  - Revolver
   - Rifle
   - Shotgun
+  - Sniper
 
 You **must** specify the target player. Online players will appear in the auto-tab complete list when writing the command. After specifying the weapon/ammo type, you must provide the amount.
 
