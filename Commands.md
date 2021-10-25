@@ -10,7 +10,7 @@ The `/undeadpandemic give` command is used to give weapons and ammo to players.
 
 Use `/undeadpandemic give weapon` to give weapons, and use `/undeadpandemic give ammo` to give ammo to players.
 
-The possible weapon types are:
+The default weapon types are:
 
   - 99P
   - AK-47
@@ -19,13 +19,15 @@ The possible weapon types are:
   - Nuck
   - Revolver
 
-The possible ammo types are:
+The default ammo types are:
 
   - Pistol
   - Revolver
   - Rifle
   - Shotgun
   - Sniper
+
+The tab complete will autofill with the weapons and ammo listed in the config file.
 
 You **must** specify the target player. Online players will appear in the auto-tab complete list when writing the command. After specifying the weapon/ammo type, you must provide the amount.
 
