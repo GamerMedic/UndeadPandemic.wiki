@@ -2,6 +2,8 @@
 
 This is the official documentation for the UndeadPandemic Minecraft:Java Spigot plugin.
 
+### [End User Licence Agreement ("EULA")](https://github.com/GamerMedic/UndeadPandemic/wiki/End-Use-Licence-Agreement)
+
 ### [Install](https://github.com/GamerMedic/UndeadPandemic/wiki/Install)
 ### [QuickStart](https://github.com/GamerMedic/UndeadPandemic/wiki/QuickStart)
 ### [Commands](https://github.com/GamerMedic/UndeadPandemic/wiki/Commands)
